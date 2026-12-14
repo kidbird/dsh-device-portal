@@ -1,0 +1,33 @@
+{
+  "meta": {
+    "title": "远程 DSH",
+    "description": "在本机 DSH 中浏览并操作同一 overlay 网络上的其他 DSH 设备，不必切换到远端桌面。",
+    "detail": "docs/DETAIL.md"
+  },
+  "title": "远程DSH",
+  "panelTitle": "远程 DSH",
+  "deviceSelectorLabel": "选择设备",
+  "localDevice": "本机",
+  "statusLocal": "当前",
+  "statusLabel": "状态",
+  "statusOnline": "在线",
+  "statusOffline": "离线",
+  "statusUnknown": "未检测",
+  "panelEmpty": "还没有连接其他设备。",
+  "panelHint": "在下方填写对方设备的地址与访问密码即可添加。",
+  "remotePending": "选中远端设备后，这里会显示它的项目与会话。",
+  "deviceListHint": "已添加的设备：",
+  "fieldName": "名称",
+  "fieldNamePlaceholder": "可选，默认用地址",
+  "fieldHost": "地址",
+  "fieldPort": "端口",
+  "fieldPin": "访问密码",
+  "fieldPinPlaceholder": "对方 pocket 的 PIN",
+  "addDevice": "添加设备",
+  "pinStoredLocally": "密码只保存在本机",
+  "deviceAdded": "已添加",
+  "deviceUpdated": "已更新",
+  "refresh": "刷新",
+  "probe": "检测",
+  "remove": "移除"
+}

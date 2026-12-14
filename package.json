@@ -1,0 +1,61 @@
+{
+  "name": "dsh-device-portal",
+  "version": "0.2.0",
+  "private": true,
+  "type": "module",
+  "description": "Remote DSH: browse and operate another machine's DSH from your own, with a built-in password-protected server. No third-party plugin required.",
+  "exports": {
+    ".": "./index.js",
+    "./client": "./client.js",
+    "./locale/*.json": "./locale/*.json",
+    "./icon": "./icon.svg"
+  },
+  "files": [
+    "index.js",
+    "client.js",
+    "remote-client.mjs",
+    "ws-raw.mjs",
+    "proxy.mjs",
+    "server.mjs",
+    "cordis.patch.yml",
+    "locale/*.json",
+    "docs",
+    "README.md",
+    "LICENSE",
+    "icon.svg"
+  ],
+  "dsh": {
+    "bundle": {
+      "patch": "./cordis.patch.yml"
+    },
+    "client": {
+      "platform": "web",
+      "immediately": true,
+      "inject": [
+        "@deepseek-ai/dsh-client-ui-slots",
+        "@deepseek-ai/dsh-client-locale"
+      ]
+    }
+  },
+  "keywords": [
+    "dsh",
+    "dsh-plugin",
+    "remote",
+    "overlay",
+    "tailscale",
+    "easytier",
+    "computer-use"
+  ],
+  "license": "MIT",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/kidbird/dsh-device-portal.git"
+  },
+  "homepage": "https://github.com/kidbird/dsh-device-portal",
+  "bugs": {
+    "url": "https://github.com/kidbird/dsh-device-portal/issues"
+  },
+  "scripts": {
+    "test": "./run-tests.sh"
+  }
+}

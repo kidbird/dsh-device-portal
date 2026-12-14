@@ -1,0 +1,33 @@
+{
+  "meta": {
+    "title": "Remote DSH",
+    "description": "Browse and operate other DSH devices on the same overlay network, without leaving this window.",
+    "detail": "docs/DETAIL.md"
+  },
+  "title": "Remote DSH",
+  "panelTitle": "Remote DSH",
+  "deviceSelectorLabel": "Select device",
+  "localDevice": "This machine",
+  "statusLocal": "Current",
+  "statusLabel": "Status",
+  "statusOnline": "Online",
+  "statusOffline": "Offline",
+  "statusUnknown": "Not checked",
+  "panelEmpty": "No other devices connected yet.",
+  "panelHint": "Fill in the remote address and access PIN below to add one.",
+  "remotePending": "Select a remote device to list its projects and sessions here.",
+  "deviceListHint": "Added devices:",
+  "fieldName": "Name",
+  "fieldNamePlaceholder": "Optional, defaults to the address",
+  "fieldHost": "Address",
+  "fieldPort": "Port",
+  "fieldPin": "Access PIN",
+  "fieldPinPlaceholder": "The other machine's pocket PIN",
+  "addDevice": "Add device",
+  "pinStoredLocally": "PIN is stored locally only",
+  "deviceAdded": "Added",
+  "deviceUpdated": "Updated",
+  "refresh": "Refresh",
+  "probe": "Check",
+  "remove": "Remove"
+}
